@@ -75,6 +75,7 @@ Banking-Finance-SQL-Data-Analysis/
 │   ├── Data_Quality_Checks.sql
 │   └── Banking_Analysis.sql
 │
+├── Outputs/
 └── README.md
 ```
 
