@@ -66,7 +66,14 @@ The project uses the following tables:
 
 The analysis aims to identify customer account patterns, transaction activities, loan trends, and banking operational insights through SQL.
 
-## 9. Project Structure
+## 9. Future Improvements
+
+- Create an interactive Banking Dashboard using Power BI.
+- Add advanced SQL analysis using Window Functions.
+- Develop customer segmentation based on banking activities.
+- Perform deeper analysis of transaction patterns and fraud indicators.
+
+## 10. Project Structure
 
 ```text
 Banking-Finance-Data-Analysis-SQL/
@@ -80,7 +87,7 @@ Banking-Finance-Data-Analysis-SQL/
 └── README.md
 ```
 
-## 10. Author
+##  Author
 
 **Sanoj Kumar Singh**
 
