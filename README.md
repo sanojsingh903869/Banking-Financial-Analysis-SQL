@@ -51,6 +51,7 @@ The project uses the following tables:
 - Subqueries
 - Common Table Expressions (CTEs)
 - Data Quality Checks
+- Date Function
 
 ## 7. Business Questions
 
@@ -68,12 +69,12 @@ The analysis aims to identify customer account patterns, transaction activities,
 ## 9. Project Structure
 
 ```text
-Banking-Finance-SQL-Data-Analysis/
+Banking-Finance-Data-Analysis-SQL/
 │
 ├── SQL_Queries/
-│   ├── Database_Overview.sql
+│   ├── Access_Tables.sql
 │   ├── Data_Quality_Checks.sql
-│   └── Banking_Analysis.sql
+│   └── Detailed_Analysis.sql
 │
 ├── Outputs/
 └── README.md
