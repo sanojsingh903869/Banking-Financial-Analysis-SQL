@@ -1,4 +1,4 @@
-# Banking & Finance SQL Data Analysis
+# Banking & Finance Data Analysis SQL
 
 ## 1. Project Overview
 
